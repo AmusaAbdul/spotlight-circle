@@ -63,7 +63,7 @@ const Gallery = () => {
                                 </div>
                             ))}
                         </div>
-                        <button onClick={() => openLink("https://wa.me/23408129725633")} className="p-2 h-fit duration-300 ease-in-out hover:scale-105 transition tracking-widest bg-border-dark text-white dark:bg-gold rounded-full dark:text-bg-dark hover:text-bg">Get one</button>
+                        <button onClick={() => openLink("https://wa.me/23408129725633")} className="p-2 h-fit duration-300 ease-in-out hover:scale-105 transition tracking-widest bg-border-dark text-white dark:bg-gold rounded-full dark:text-bg-dark hover:text-bg">Enquiry</button>
                     </div>
                 </div>
 
