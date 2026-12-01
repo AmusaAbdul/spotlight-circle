@@ -12,6 +12,7 @@ import { Analytics } from "@vercel/analytics/next"
 function App() {
   return (
     <div>
+      <Analytics />
       <Navbar />
       <Hero />
       <hr className="border-t-2 border-border-dark mt-15 dark:border-gold-dark" />
@@ -29,7 +30,6 @@ function App() {
       <Spornsorship />
       <hr className="border-t-6 border-border-dark mt-15 dark:border-gold-dark" />
       <Footer />
-      <Analytics />
     </div>
   )
 }
