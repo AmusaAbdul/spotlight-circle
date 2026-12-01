@@ -7,7 +7,7 @@ import Gallery from "./components/Gallery"
 import Ticket from "./components/Ticket"
 import Footer from "./components/Footer"
 import Spornsorship from './components/Spornsorship';
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   return (
