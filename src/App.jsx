@@ -7,6 +7,7 @@ import Gallery from "./components/Gallery"
 import Ticket from "./components/Ticket"
 import Footer from "./components/Footer"
 import Spornsorship from './components/Spornsorship';
+import { Analytics } from "@vercel/analytics/next"
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
       <Spornsorship />
       <hr className="border-t-6 border-border-dark mt-15 dark:border-gold-dark" />
       <Footer />
+      <Analytics />
     </div>
   )
 }
